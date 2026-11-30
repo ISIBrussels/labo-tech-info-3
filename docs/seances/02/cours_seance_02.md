@@ -11,9 +11,9 @@ footer: "[Accueil](../../index.html)"
 
 Thème à définir
 
+[Syllabus](syllabus_seance_02.html)
 [Quiz](quiz_seance_02.html)
 [Exercices](exercices_seance_02.html)
-[Syllabus](syllabus_seance_02.html)
 
 ---
 
