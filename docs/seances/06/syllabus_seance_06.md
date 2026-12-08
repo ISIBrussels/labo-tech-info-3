@@ -1,4 +1,4 @@
-# Séance 6 — Programmation orientée objet : suite
+# Séance 6 — Programmation orientée objet (composition et méthodes métier)
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

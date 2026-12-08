@@ -59,7 +59,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
     </tr>
     <tr>
       <td>5</td>
-      <td>Programmation orientée objet : les bases</td>
+      <td>Programmation orientée objet (classes et objets)</td>
       <td><a href="seances/05/cours_seance_05.md">Slides</a></td>
       <td><a href="seances/05/syllabus_seance_05.md">Syllabus</a></td>
       <td><a href="seances/05/quiz_seance_05.html">Quiz</a></td>
@@ -67,7 +67,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
     </tr>
     <tr>
       <td>6</td>
-      <td>Programmation orientée objet : suite</td>
+      <td>Programmation orientée objet (composition et méthodes métier)</td>
       <td><a href="seances/06/cours_seance_06.md">Slides</a></td>
       <td><a href="seances/06/syllabus_seance_06.md">Syllabus</a></td>
       <td><a href="seances/06/quiz_seance_06.html">Quiz</a></td>

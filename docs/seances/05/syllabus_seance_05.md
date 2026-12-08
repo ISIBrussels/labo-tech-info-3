@@ -1,4 +1,4 @@
-# Séance 5 — Programmation orientée objet : les bases
+# Séance 5 — Programmation orientée objet (classes et objets)
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
