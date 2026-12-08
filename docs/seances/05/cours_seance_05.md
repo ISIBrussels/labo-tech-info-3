@@ -1,7 +1,7 @@
 ---
 marp: true
 theme: tech-info
-title: "Séance 5 — POO : les bases"
+title: "Séance 5 — Programmation orientée objet : les bases"
 paginate: true
 header: "Labo Tech Info 3 — Séance 5 [Sylvain Huraux - HE2B - ISIB](mailto:shuraux@he2b.be)"
 footer: "[Accueil](../../index.html)"
@@ -9,7 +9,7 @@ footer: "[Accueil](../../index.html)"
 
 # Séance 5
 
-<em>POO</em> : les bases
+Programmation orientée objet : les bases
 
 [Syllabus](syllabus_seance_05.html)
 [Quiz](quiz_seance_05.html)

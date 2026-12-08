@@ -9,7 +9,7 @@ footer: "[Accueil](../../index.html)"
 
 # Séance 3
 
-<em>SQL</em> et SQLite
+SQL et SQLite
 
 [Syllabus](syllabus_seance_03.html)
 [Quiz](quiz_seance_03.html)

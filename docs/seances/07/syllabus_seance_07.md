@@ -1,4 +1,4 @@
-# Séance 7 — Synthèse et approfondissement
+# Séance 7 — Programmation orientée objet et SQL
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

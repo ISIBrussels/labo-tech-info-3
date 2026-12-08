@@ -1,4 +1,4 @@
-# Séance 6 — Objets et <em>SQL</em> (persistance)
+# Séance 6 — Programmation orientée objet : suite
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

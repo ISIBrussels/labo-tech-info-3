@@ -1,4 +1,4 @@
-# Séance 5 — <em>POO</em> : les bases
+# Séance 5 — Programmation orientée objet : les bases
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

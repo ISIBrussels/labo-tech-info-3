@@ -1,4 +1,4 @@
-# Séance 3 — <em>SQL</em> et SQLite
+# Séance 3 — SQL et SQLite
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
