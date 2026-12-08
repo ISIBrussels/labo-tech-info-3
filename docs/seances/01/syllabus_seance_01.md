@@ -1,4 +1,4 @@
-# Séance 1 — Pandas : les bases
+# Séance 1 — Pandas
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

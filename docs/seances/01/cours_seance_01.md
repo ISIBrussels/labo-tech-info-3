@@ -1,7 +1,7 @@
 ---
 marp: true
 theme: tech-info
-title: "Séance 1 — Pandas : les bases"
+title: "Séance 1 — Pandas"
 paginate: true
 header: "Labo Tech Info 3 — Séance 1 [Sylvain Huraux - HE2B - ISIB](mailto:shuraux@he2b.be)"
 footer: "[Accueil](../../index.html)"
@@ -9,7 +9,7 @@ footer: "[Accueil](../../index.html)"
 
 # Séance 1
 
-Pandas : les bases
+Pandas
 
 [Syllabus](syllabus_seance_01.html)
 [Quiz](quiz_seance_01.html)

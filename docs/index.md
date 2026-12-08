@@ -27,7 +27,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
   <tbody>
     <tr>
       <td>1</td>
-      <td>Pandas : les bases</td>
+      <td>Pandas</td>
       <td><a href="seances/01/cours_seance_01.md">Slides</a></td>
       <td><a href="seances/01/syllabus_seance_01.md">Syllabus</a></td>
       <td><a href="seances/01/quiz_seance_01.html">Quiz</a></td>
