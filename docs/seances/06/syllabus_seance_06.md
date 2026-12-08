@@ -1,4 +1,4 @@
-# Séance 6 — Thème à définir
+# Séance 6 — Objets et SQL (persistance)
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

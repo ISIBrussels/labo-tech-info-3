@@ -1,4 +1,4 @@
-# Séance 5 — Thème à définir
+# Séance 5 — POO : les bases
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

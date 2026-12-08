@@ -1,4 +1,4 @@
-# Séance 7 — Thème à définir
+# Séance 7 — Synthèse et approfondissement
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

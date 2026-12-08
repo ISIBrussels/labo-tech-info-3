@@ -1,4 +1,4 @@
-# Séance 1 — Thème à définir
+# Séance 1 — Pandas : les bases
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

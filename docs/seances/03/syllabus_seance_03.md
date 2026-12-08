@@ -1,4 +1,4 @@
-# Séance 3 — Thème à définir
+# Séance 3 — SQL et SQLite (bases, jointures)
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

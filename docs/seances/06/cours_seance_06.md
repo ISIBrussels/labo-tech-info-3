@@ -1,7 +1,7 @@
 ---
 marp: true
 theme: tech-info
-title: "Séance 6 — Thème à définir"
+title: "Séance 6 — Objets et SQL (persistance)"
 paginate: true
 header: "Labo Tech Info 3 — Séance 6 [Sylvain Huraux - HE2B - ISIB](mailto:shuraux@he2b.be)"
 footer: "[Accueil](../../index.html)"
@@ -9,7 +9,7 @@ footer: "[Accueil](../../index.html)"
 
 # Séance 6
 
-Thème à définir
+Objets et SQL (persistance)
 
 [Syllabus](syllabus_seance_06.html)
 [Quiz](quiz_seance_06.html)

@@ -1,4 +1,4 @@
-# Séance 2 — Thème à définir
+# Séance 2 — Modèle relationnel et ERD
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

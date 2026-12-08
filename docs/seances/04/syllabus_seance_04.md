@@ -1,4 +1,4 @@
-# Séance 4 — Thème à définir
+# Séance 4 — Python et sqlite3
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>
