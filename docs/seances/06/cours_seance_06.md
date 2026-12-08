@@ -9,7 +9,7 @@ footer: "[Accueil](../../index.html)"
 
 # Séance 6
 
-Objets et SQL (persistance)
+Objets et <em>SQL</em> (persistance)
 
 [Syllabus](syllabus_seance_06.html)
 [Quiz](quiz_seance_06.html)

@@ -1,4 +1,4 @@
-# Séance 2 — Modèle relationnel et ERD
+# Séance 2 — Modèle relationnel et <em>ERD</em>
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

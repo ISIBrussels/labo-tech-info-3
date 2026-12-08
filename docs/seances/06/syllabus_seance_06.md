@@ -1,4 +1,4 @@
-# Séance 6 — Objets et SQL (persistance)
+# Séance 6 — Objets et <em>SQL</em> (persistance)
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

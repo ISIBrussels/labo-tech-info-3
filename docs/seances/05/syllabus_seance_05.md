@@ -1,4 +1,4 @@
-# Séance 5 — POO : les bases
+# Séance 5 — <em>POO</em> : les bases
 
 <nav class="page-nav">
   <a href="../../index.html">Accueil</a>

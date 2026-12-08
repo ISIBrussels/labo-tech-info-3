@@ -35,7 +35,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
     </tr>
     <tr>
       <td>2</td>
-      <td>Modèle relationnel et ERD</td>
+      <td>Modèle relationnel et <em>ERD</em></td>
       <td><a href="seances/02/cours_seance_02.md">Slides</a></td>
       <td><a href="seances/02/syllabus_seance_02.md">Syllabus</a></td>
       <td><a href="seances/02/quiz_seance_02.html">Quiz</a></td>
@@ -43,7 +43,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
     </tr>
     <tr>
       <td>3</td>
-      <td>SQL et SQLite</td>
+      <td><em>SQL</em> et SQLite</td>
       <td><a href="seances/03/cours_seance_03.md">Slides</a></td>
       <td><a href="seances/03/syllabus_seance_03.md">Syllabus</a></td>
       <td><a href="seances/03/quiz_seance_03.html">Quiz</a></td>
@@ -59,7 +59,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
     </tr>
     <tr>
       <td>5</td>
-      <td>POO : les bases</td>
+      <td><em>POO</em> : les bases</td>
       <td><a href="seances/05/cours_seance_05.md">Slides</a></td>
       <td><a href="seances/05/syllabus_seance_05.md">Syllabus</a></td>
       <td><a href="seances/05/quiz_seance_05.html">Quiz</a></td>
@@ -67,7 +67,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
     </tr>
     <tr>
       <td>6</td>
-      <td>Objets et SQL (persistance)</td>
+      <td>Objets et <em>SQL</em> (persistance)</td>
       <td><a href="seances/06/cours_seance_06.md">Slides</a></td>
       <td><a href="seances/06/syllabus_seance_06.md">Syllabus</a></td>
       <td><a href="seances/06/quiz_seance_06.html">Quiz</a></td>

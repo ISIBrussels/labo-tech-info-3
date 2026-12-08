@@ -9,7 +9,7 @@ footer: "[Accueil](../../index.html)"
 
 # Séance 5
 
-POO : les bases
+<em>POO</em> : les bases
 
 [Syllabus](syllabus_seance_05.html)
 [Quiz](quiz_seance_05.html)

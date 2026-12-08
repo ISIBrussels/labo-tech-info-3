@@ -9,7 +9,7 @@ footer: "[Accueil](../../index.html)"
 
 # Séance 2
 
-Modèle relationnel et ERD
+Modèle relationnel et <em>ERD</em>
 
 [Syllabus](syllabus_seance_02.html)
 [Quiz](quiz_seance_02.html)
