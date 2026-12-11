@@ -35,7 +35,7 @@ Vous y trouverez l'ensemble des ressources du laboratoire :
     </tr>
     <tr>
       <td>2</td>
-      <td>Modèle relationnel et <em>ERD</em></td>
+      <td>Base de données relationnelles</td>
       <td><a href="seances/02/cours_seance_02.md">Slides</a></td>
       <td><a href="seances/02/syllabus_seance_02.md">Syllabus</a></td>
       <td><a href="seances/02/quiz_seance_02.html">Quiz</a></td>
